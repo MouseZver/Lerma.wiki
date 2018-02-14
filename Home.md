@@ -1,5 +1,5 @@
-* [Lerma::prepare](/MouseZver/Lerma/wiki/Краткое-руководство/_edit#lermaprepare)
-* [Lerma::query](/MouseZver/Lerma/wiki/Краткое-руководство/_edit#lermaquery)
+* [Lerma::prepare](/MouseZver/Lerma/wiki/Руководство#lermaprepare)
+* [Lerma::query](/MouseZver/Lerma/wiki/Руководство#lermaquery)
 * Lerma::fetch
 * Lerma::fetchAll
 * Lerma::countColumn
