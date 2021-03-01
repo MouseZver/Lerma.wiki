@@ -1,9 +1,1 @@
-* [Lerma::prepare](/MouseZver/Lerma/wiki/Руководство#lermaprepare)
-* [Lerma::query](/MouseZver/Lerma/wiki/Руководство#lermaquery)
-* Lerma::fetch
-* Lerma::fetchAll
-* Lerma::countColumn
-* Lerma::rowCount
-* Lerma::insertID
-* Lerma::beginTransaction
-* Lerma::commit
+ 
